@@ -477,7 +477,7 @@ class GroqVoiceApp(tk.Tk):
             ))
 
         except Exception as e:
-            self.after(0, lambda: self.set_status(f"エラー: {e}"))
+            self.after(0, lambda e=e: self.set_status(f"エラー: {e}"))
 
         finally:
             self.processing = False
